@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PitPilot by FireIQ | Low-and-slow without the babysitting</title>
+  <meta name="description" content="PitPilot is a smart barbecue assistant that monitors your cook and automates spritzing, helping you get repeatable low-and-slow results without constant lid checks.">
+  <meta name="theme-color" content="#101824">
+  <meta property="og:title" content="PitPilot by FireIQ">
+  <meta property="og:description" content="It watches the cook. You take the credit.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://getpitpilot.com/">
+  <meta property="og:image" content="https://getpitpilot.com/assets/social-share.png">
+  <link rel="icon" href="assets/pitpilot-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#top" aria-label="PitPilot home">
+        <img src="assets/pitpilot-logo.svg" alt="PitPilot">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <nav id="nav-menu" class="nav-menu" aria-label="Primary navigation">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#compatibility">Compatibility</a>
+        <a href="#build">The build</a>
+        <a class="nav-cta" data-link="kickstarter" href="#launch">Kickstarter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="hero-glow"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Smart barbecue automation · Built by FireIQ</p>
+          <h1>Low-and-slow,<br><span>minus the babysitting.</span></h1>
+          <p class="hero-lead">PitPilot monitors your cook and automates spritzing so you can protect bark, reduce unnecessary lid checks, and repeat your best results.</p>
+          <p class="promise">It watches the cook. You take the credit.</p>
+          <div class="cta-row">
+            <a class="button primary" href="#early-access">Join early access</a>
+            <a class="button secondary" data-link="kickstarter" href="#launch">Follow on Kickstarter</a>
+          </div>
+          <div class="trust-row" aria-label="PitPilot benefits">
+            <span>No mandatory subscription</span>
+            <span>Local controls</span>
+            <span>Designed around your cook</span>
+          </div>
+        </div>
+        <div class="product-stage" aria-label="PitPilot product concept">
+          <div class="product-card">
+            <img class="grill-art" src="assets/grillimage.png" alt="Stylized smoker grill">
+            <div class="dashboard-card">
+              <div class="dashboard-top"><strong>PitPilot</strong><span class="status-dot">LIVE</span></div>
+              <div class="metric"><span>Pit temperature</span><strong>225°F</strong></div>
+              <div class="metric"><span>Chamber humidity</span><strong>52%</strong></div>
+              <div class="metric"><span>Meat temperature</span><strong>163°F</strong></div>
+              <div class="metric"><span>Next spritz</span><strong>24:36</strong></div>
+              <div class="spritz-state">AUTOMATION ACTIVE</div>
+            </div>
+          </div>
+          <p class="prototype-note">Prototype development in progress. Final production appearance may change.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="early-access" class="signup-band">
+      <div class="wrap signup-grid">
+        <div>
+          <p class="eyebrow">Help shape the first production run</p>
+          <h2>Join the PitPilot Test Kitchen</h2>
+          <p>Get prototype updates, Kickstarter launch alerts, early pricing, and short product surveys that influence the final build.</p>
+        </div>
+        <form id="early-access-form" class="signup-form" method="post">
+          <label><span>Name</span><input name="name" autocomplete="name" placeholder="Your name" required></label>
+          <label><span>Email</span><input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label><span>Your smoker or grill</span><input name="smoker" placeholder="Pellet, offset, kettle, ceramic…"></label>
+          <input type="hidden" name="source" value="getpitpilot.com-homepage">
+          <label class="consent"><input type="checkbox" name="consent" required><span>I agree to receive PitPilot development and launch emails. I can unsubscribe at any time.</span></label>
+          <button class="button primary" type="submit">Join early access</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <div class="wrap">
+        <p class="eyebrow">A calmer cook in three steps</p>
+        <h2>Program it. Walk away. Take the credit.</h2>
+        <div class="steps-grid">
+          <article><span>01</span><h3>Set the cook</h3><p>Choose timing, spritz duration, alarms, and temperature targets from the touchscreen.</p></article>
+          <article><span>02</span><h3>Let PitPilot watch</h3><p>Monitor pit conditions and meat temperature while PitPilot follows the spritz schedule.</p></article>
+          <article><span>03</span><h3>Repeat what worked</h3><p>Use cook history and saved settings to make your best barbecue less dependent on luck.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section section-dark">
+      <div class="wrap">
+        <p class="eyebrow">Built around real barbecue problems</p>
+        <h2>More consistency. Fewer unnecessary lid checks.</h2>
+        <div class="feature-grid">
+          <article><h3>Scheduled spritzing</h3><p>Set adjustable intervals and burst durations instead of relying on a phone timer.</p></article>
+          <article><h3>Cook monitoring</h3><p>Track pit temperature, chamber humidity, and supported meat-probe readings in one place.</p></article>
+          <article><h3>Local dashboard</h3><p>View status from your phone on the local network without making the core product depend on a cloud account.</p></article>
+          <article><h3>Safety controls</h3><p>Use configurable alarms, minimum-temperature protection, and manual override.</p></article>
+          <article><h3>Cook history</h3><p>Record the settings and conditions that produced your strongest results.</p></article>
+          <article><h3>Portable design</h3><p>Designed to work beside different smokers rather than permanently locking you into one grill.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="compatibility" class="section">
+      <div class="wrap compatibility-grid">
+        <div>
+          <p class="eyebrow">Compatibility without overpromising</p>
+          <h2>Designed for standard wired probes and selected wireless broadcasts.</h2>
+          <p>PitPilot's current prototype architecture supports K-type thermocouple inputs and is being tested with selected Bluetooth probe families. Exact model compatibility will be published only after validation on production-equivalent hardware.</p>
+          <a class="text-link" href="mailto:support@getpitpilot.com?subject=PitPilot%20probe%20compatibility">Ask about your probe →</a>
+        </div>
+        <div class="compat-card">
+          <h3>Current validation priorities</h3>
+          <ul>
+            <li>Standard mini-connector K-type thermocouple probes</li>
+            <li>ThermoPro broadcast-style BLE models</li>
+            <li>Additional open-broadcast BLE probes after testing</li>
+          </ul>
+          <p class="small">App-locked or account-dependent probes may require future integrations and are not promised for the first production run.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="build" class="section build-section">
+      <div class="wrap build-grid">
+        <div>
+          <p class="eyebrow">Built in public</p>
+          <h2>The road to the first 500 units</h2>
+          <p>PitPilot began as a practical answer to a simple problem: great barbecue needs attention, but the pitmaster should not have to spend the entire cook staring at a timer. FireIQ is now refining the prototype, testing the firmware and hardware, and preparing a manufacturable first run.</p>
+          <p>Supporters will see the real process—tests, failures, improvements, supplier decisions, and production milestones.</p>
+        </div>
+        <div class="milestones">
+          <div><span>Now</span><strong>Functional prototype build and validation</strong></div>
+          <div><span>Next</span><strong>Production PCB, enclosure, and supplier quotes</strong></div>
+          <div><span>Launch</span><strong>Kickstarter campaign for the first 500 units</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="launch" class="section launch-section">
+      <div class="wrap launch-card">
+        <div>
+          <p class="eyebrow">Choose your next step</p>
+          <h2>Follow the build now. Back the first run when it is ready.</h2>
+          <p>The website is the home for education and early access. Kickstarter will fund the first production run. The store will handle direct sales when inventory is available.</p>
+        </div>
+        <div class="launch-links">
+          <a class="button primary" data-link="kickstarter" href="#">Kickstarter</a>
+          <a class="button secondary" data-link="shop" href="#">PitPilot store</a>
+          <a class="button ghost" data-link="facebook" href="#">Facebook</a>
+          <a class="button ghost" data-link="instagram" href="#">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <img src="assets/pitpilot-logo.svg" alt="PitPilot" class="footer-logo">
+        <p>PitPilot is a FireIQ brand developing smarter tools for low-and-slow cooking.</p>
+      </div>
+      <div><strong>Explore</strong><a href="#how">How it works</a><a href="#compatibility">Compatibility</a><a href="#build">Build updates</a></div>
+      <div><strong>Connect</strong><a data-link="facebook" href="#">Facebook</a><a data-link="instagram" href="#">Instagram</a><a data-link="kickstarter" href="#">Kickstarter</a></div>
+      <div><strong>Contact</strong><a href="mailto:hello@getpitpilot.com">hello@getpitpilot.com</a><a href="mailto:support@getpitpilot.com">support@getpitpilot.com</a></div>
+    </div>
+    <div class="wrap legal-row"><span>© <span id="year"></span> FireIQ. All rights reserved.</span><span>Prototype specifications may change before production.</span></div>
+  </footer>
+</body>
+</html>
