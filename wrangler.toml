@@ -11,6 +11,10 @@ not_found_handling = "404-page"
 pattern = "getpitpilot.com/*"
 zone_name = "getpitpilot.com"
 
+[[routes]]
+pattern = "www.getpitpilot.com"
+custom_domain = true
+
 [observability]
 enabled = true
 head_sampling_rate = 1

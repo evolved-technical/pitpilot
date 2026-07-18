@@ -7,6 +7,7 @@
 - Production branch: `main`
 - Cloudflare Worker: `getpitpilot`
 - Production route: `getpitpilot.com/*`
+- Production custom domain: `www.getpitpilot.com`
 - Wrangler configuration: `wrangler.toml`
 - Traffic logs: Cloudflare Workers Observability, sampling 100% of requests
 
@@ -41,7 +42,6 @@ For deployment history, use `npx wrangler deployments list`. For charts and stor
 
 ## Remaining setup items
 
-- `www.getpitpilot.com` does not currently resolve. Add it as a Cloudflare DNS hostname before attaching a second route or redirect.
 - The early-access Formspree endpoint is still a placeholder in `website/config.js`.
 - YouTube and TikTok profile URLs are blank until those accounts exist.
 
