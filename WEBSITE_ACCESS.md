@@ -42,7 +42,7 @@ For deployment history, use `npx wrangler deployments list`. For charts and stor
 
 ## Remaining setup items
 
-- The early-access Formspree endpoint is still a placeholder in `website/config.js`.
+- The early-access form is connected to Formspree through the endpoint in `website/config.js`.
 - YouTube and TikTok profile URLs are blank until those accounts exist.
 
 Never place Cloudflare, GitHub, Formspree, social-media, or other private tokens in source files or chat.
